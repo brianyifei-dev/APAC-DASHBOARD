@@ -129,16 +129,13 @@ def main():
                     close = solo["Close"].squeeze(); open_ = solo["Open"].squeeze()
             except Exception:
                 pass
-        if close.dropna().empty and y.startswith("ETPM"):
-            for alt in ("80019.AX", "80022.AX", "80023.AX", "80018.AX"):
-                try:
-                    import yfinance as yf
-                    solo = yf.download(alt, period="2y", interval="1d", auto_adjust=True, progress=False)
-                    if not solo.empty:
-                        close = solo["Close"].squeeze(); open_ = solo["Open"].squeeze()
-                        break
-                except Exception:
-                    continue
+        # The ETPM* alternate-symbol fallback was removed. It tried one flat list
+        # of numeric codes for every ETPM ticker and took the first that returned
+        # data, with no ticker-to-symbol mapping -- so a single resolving code would
+        # have been written into the platinum, palladium and basket rows alike. None
+        # of the four codes it probed had ever resolved, so it was 12 failed calls a
+        # run. ETPMPM/ETPMPT/ETPMPD all trade normally on ASX; Yahoo simply does not
+        # carry them. Leave the rows blank until it does.
         if close.dropna().empty:
             sq = stooq_fallback(y)
             if sq is not None and not sq.empty:
