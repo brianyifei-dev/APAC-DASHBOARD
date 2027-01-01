@@ -1002,15 +1002,6 @@
  {
   "tab": "themes",
   "group": "AUS Themes",
-  "ticker": "HHIF",
-  "yahoo": "HHIF.AX",
-  "theme": "Hejaz High Inno Active ETF",
-  "long": "",
-  "short": ""
- },
- {
-  "tab": "themes",
-  "group": "AUS Themes",
   "ticker": "SMHG",
   "yahoo": "SMHG.AX",
   "theme": "Global Semiconductor",
