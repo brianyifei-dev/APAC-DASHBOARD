@@ -81,7 +81,7 @@ td.trend,th.trend{background:rgba(232,179,75,.035)}
 tr:hover td.trend{background:rgba(232,179,75,.08)}
 td{padding:5px 8px;text-align:right;border-bottom:1px solid #151d27;white-space:nowrap}
 td.l{text-align:left} tr:hover td{background:#161f2a}
-.tk{color:#e8eef5;font-weight:600}.th-name{color:var(--head);font-size:12px}
+.tk{color:#e8eef5;font-weight:600}.th-name{color:var(--head);font-size:12px}.th-name[title]{cursor:help}.dvr{color:var(--dim);margin-left:4px;font-size:10px}
 .pair{color:var(--dim);font-size:10.5px}.pair b{color:var(--up);font-weight:500}.pair s{color:var(--dn);font-weight:500;text-decoration:none}
 .up{color:var(--up)}.dn{color:var(--dn)}.fl{color:var(--flat)}
 .gate-y{color:var(--up);font-weight:600}.gate-n{color:var(--dn)}
@@ -180,8 +180,9 @@ const TABS = {
       { title:'AUS Categories',   sub:'Rolling Weekly %', groups:['AUS Category ETFs'],   key:'roll_w' },
       { title:'HOSTPLUS Themes',  sub:'Rolling Weekly %', groups:['HOSTPLUS Theme ETFs'], key:'roll_w' },
       { title:'HOSTPLUS Global',  sub:'Rolling Weekly %', groups:['HOSTPLUS Global ETFs'],key:'roll_w' },
+      { title:'Fixed Income',     sub:'Rolling Monthly %',groups:['AUS & Global Fixed Income'], key:'roll_m' },
     ],
-    foot:'Top-5 boards rank every ticker on this tab. ASX-listed category, index, theme, global and income ETFs plus US benchmarks. Yield column shows live trailing-12-month distributions.'
+    foot:'<b>Currency convention</b> \u2014 unhedged is the default and carries no marking. Any row labelled <b>(AUD Hedged)</b> is currency-hedged back to AUD. Where both legs exist (IVV/IHVV, NDQ/HNDQ, BGBL/HGBL, QUAL/QHAL) the spread between them is the AUD move against that market \u2014 less hedging cost, so read it as direction, not a precise FX print. <b>BGBL\u2212HGBL is the cleanest of these</b>: HGBL holds BGBL outright, so the hedge is the only difference. DJRE\u2212GLPR is <i>not</i> a clean FX read \u2014 index family, ESG tilt, Australia inclusion and operating-company inclusion all differ as well.<br><b>Screened products</b> \u2014 ESGI and DJRE apply sustainability screens, so they are not neutral index exposure. OOO is <b>synthetic</b> (futures-based): expect roll decay in contango.<br><b>Theme labels</b> state the underlying bet rather than the vendor name. ACDC is grid and power equipment plus battery materials, not a clean lithium play. ROBO is factory automation, not AI chips. CNEW is 120 equal-weighted mainland names in consumer, health and tech \u2014 not China big tech. GLIN is regulated North American power, pipelines, rail and toll-like traffic; data-centre power demand is a plausible tailwind the index does not target.<br><b>Fixed income</b> is ordered by ascending duration and credit risk. The duration-normalised implied-\u0394yield ladder from the US board is not yet ported here \u2014 it needs per-fund duration figures.<br>Top-5 boards rank every ticker on this tab. Yield column shows live trailing-12-month distributions.'
   },
   themes: {
     label:'Themes',
@@ -341,7 +342,7 @@ function render(tab){
       }
       return `<tr>
         <td class="l tk">${r.ticker}</td>
-        <td class="l th-name">${r.theme}</td>
+        <td class="l th-name"${r.driver?` title="${r.driver}"`:''}>${r.theme}${r.driver?'<span class="dvr">\u00b7</span>':''}</td>
         <td>${r.price!=null?r.price.toFixed(2):'<span class="na">·</span>'}</td>
         <td class="ddc">${dd(r.off52h)}</td>
         <td>${pair}</td>
