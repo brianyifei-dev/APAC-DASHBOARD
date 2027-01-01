@@ -823,29 +823,32 @@
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9807",
-  "yahoo": "9807.HK",
+  "ticker": "2807",
+  "yahoo": "2807.HK",
   "theme": "China Robot & AI",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9807.HK"
  },
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9826",
-  "yahoo": "9826.HK",
+  "ticker": "2826",
+  "yahoo": "2826.HK",
   "theme": "China Cloud Computing",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9826.HK"
  },
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9191",
-  "yahoo": "9191.HK",
+  "ticker": "3191",
+  "yahoo": "3191.HK",
   "theme": "China Semi",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9191.HK"
  },
  {
   "tab": "themes",
@@ -868,29 +871,32 @@
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9845",
-  "yahoo": "9845.HK",
+  "ticker": "2845",
+  "yahoo": "2845.HK",
   "theme": "China EV & Battery",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9845.HK"
  },
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9809",
-  "yahoo": "9809.HK",
+  "ticker": "2809",
+  "yahoo": "2809.HK",
   "theme": "China Clean Energy",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9809.HK"
  },
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9820",
-  "yahoo": "9820.HK",
+  "ticker": "2820",
+  "yahoo": "2820.HK",
   "theme": "China Biotech",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9820.HK"
  },
  {
   "tab": "themes",
@@ -949,20 +955,22 @@
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9001",
-  "yahoo": "9001.HK",
+  "ticker": "3001",
+  "yahoo": "3001.HK",
   "theme": "China USD Property Bond",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9001.HK"
  },
  {
   "tab": "themes",
   "group": "HK \u00b7 CN & Asia Themes",
-  "ticker": "9047",
-  "yahoo": "9047.HK",
+  "ticker": "3047",
+  "yahoo": "3047.HK",
   "theme": "DCE Iron Ore Future Index",
   "long": "",
-  "short": ""
+  "short": "",
+  "usd_twin": "9047.HK"
  },
  {
   "tab": "themes",
