@@ -47,29 +47,14 @@ def stooq_fallback(ticker: str) -> pd.DataFrame | None:
         return None
 
 
-def best_hk_counter(code_hk: str, hist, tickers_avail) -> str:
-    """For HK 9xxx USD counters, prefer whichever counter (9xxx USD vs 2xxx/3xxx HKD twin)
-    has the larger 63-day median dollar volume. Returns the yahoo symbol to use."""
-    base = code_hk.split(".")[0]
-    if not base.startswith("9") or len(base) != 4:
-        return code_hk
-    candidates = [code_hk] + [p + base[1:] + ".HK" for p in ("2", "3")]
-    best, best_dv = code_hk, -1.0
-    import yfinance as yf
-    for cand in candidates:
-        try:
-            d = yf.download(cand, period="6mo", interval="1d", auto_adjust=True, progress=False)
-            if d.empty:
-                continue
-            dv = float((d["Close"].squeeze() * d["Volume"].squeeze()).tail(63).median())
-            if dv > best_dv:
-                best, best_dv = cand, dv
-        except Exception:
-            continue
-    return best
-
-
-
+# NOTE: HK counter selection used to be dynamic. That code was removed because it
+# guessed the HKD twin by swapping the leading digit, which is not a rule: 2191 is
+# SF Real Estate Investment Trust, not Global X China Semiconductor, and 2001 is
+# China New Higher Education Group, not Premia China USD Property Bond -- and 2001
+# won the volume test, so the wrong security was priced into that row. It also
+# compared USD turnover against HKD turnover without converting, biasing every
+# comparison ~7.8x toward the HKD twin. The winning counter for each pair is now
+# hardcoded in universe.json; re-check it if HK liquidity shifts materially.
 
 
 def metrics_for(close: pd.Series, open_: pd.Series, spy: pd.Series) -> dict:
@@ -131,22 +116,6 @@ def main():
         t = u["ticker"]
         y = SYM[t]
 
-        if y.endswith(".HK") and y.split(".")[0].startswith("9"):
-            y2 = best_hk_counter(y, hist, TICKERS)
-            if y2 != y:
-                u = {**u, "counter_used": y2}
-                y = y2
-                # fetch chosen counter solo since batch didn't include it
-                try:
-                    import yfinance as yf
-                    solo = yf.download(y, period="2y", interval="1d", auto_adjust=True, progress=False)
-                    if not solo.empty:
-                        hist = hist  # unchanged; use solo directly below
-                        close, open_ = solo["Close"].squeeze(), solo["Open"].squeeze()
-                        m = metrics_for(close, open_, spy)
-                        rows.append({**u, **m}); continue
-                except Exception:
-                    pass
         try:
             close, open_ = hist[y]["Close"], hist[y]["Open"]
         except KeyError:
