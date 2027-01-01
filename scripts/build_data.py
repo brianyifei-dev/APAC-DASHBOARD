@@ -216,9 +216,15 @@ def main():
         # keys: group, theme, ticker, long, short + metrics
 
     as_of = str(spy.index[-1].date())
-    # cross-sectional IBD-style RS Rating (1-99) across full universe
-    scores = [(i, r["rs_raw"]) for i, r in enumerate(rows) if r.get("rs_raw") is not None]
-    if scores:
+    # IBD-style RS Rating (1-99), ranked WITHIN each tab to match the US board.
+    # Ranking across the whole universe pooled ASX bond ETFs with HK single-theme
+    # funds, so both ends were dominated by the most volatile cohort and
+    # everything else compressed toward the middle.
+    for tab in {r.get("tab") for r in rows}:
+        scores = [(i, r["rs_raw"]) for i, r in enumerate(rows)
+                  if r.get("tab") == tab and r.get("rs_raw") is not None]
+        if not scores:
+            continue
         ranked = sorted(scores, key=lambda x: x[1])
         n = len(ranked)
         for rank, (i, _) in enumerate(ranked):
