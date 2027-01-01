@@ -87,9 +87,7 @@
   "yahoo": "ILC.AX",
   "theme": "ASX 20",
   "long": "",
-  "short": "",
-  "mcap": 697504475.7,
-  "exp": 0.0024
+  "short": ""
  },
  {
   "tab": "macro",
@@ -98,9 +96,7 @@
   "yahoo": "SFY.AX",
   "theme": "ASX 50",
   "long": "",
-  "short": "",
-  "mcap": 786509907.79,
-  "exp": 0.002
+  "short": ""
  },
  {
   "tab": "macro",
@@ -109,9 +105,7 @@
   "yahoo": "A200.AX",
   "theme": "ASX 200",
   "long": "",
-  "short": "",
-  "mcap": 7454553689,
-  "exp": 0.0004
+  "short": ""
  },
  {
   "tab": "macro",
@@ -120,9 +114,7 @@
   "yahoo": "IOZ.AX",
   "theme": "ASX 200",
   "long": "",
-  "short": "",
-  "mcap": 7177539530,
-  "exp": 0.0005
+  "short": ""
  },
  {
   "tab": "macro",
@@ -131,9 +123,7 @@
   "yahoo": "MVW.AX",
   "theme": "Equal Weight ASX 200",
   "long": "",
-  "short": "",
-  "mcap": 2851324920.78,
-  "exp": 0.0035
+  "short": ""
  },
  {
   "tab": "macro",
@@ -142,9 +132,7 @@
   "yahoo": "OZXX.AX",
   "theme": "ASX 200 Healthcare, Tech & Comsumer",
   "long": "",
-  "short": "",
-  "mcap": 8490878.4,
-  "exp": 0.0025
+  "short": ""
  },
  {
   "tab": "macro",
@@ -153,9 +141,7 @@
   "yahoo": "OZF.AX",
   "theme": "ASX200 Finance EX A-REIT",
   "long": "",
-  "short": "",
-  "mcap": 38995026.63,
-  "exp": 0.0034
+  "short": ""
  },
  {
   "tab": "macro",
@@ -164,9 +150,7 @@
   "yahoo": "SLF.AX",
   "theme": "ASX 200 List Prop",
   "long": "",
-  "short": "",
-  "mcap": 560868517.29,
-  "exp": 0.0016
+  "short": ""
  },
  {
   "tab": "macro",
@@ -175,9 +159,7 @@
   "yahoo": "OZR.AX",
   "theme": "ASX 200 Resources",
   "long": "",
-  "short": "",
-  "mcap": 164833578.4,
-  "exp": 0.0034
+  "short": ""
  },
  {
   "tab": "macro",
@@ -186,9 +168,7 @@
   "yahoo": "ATEC.AX",
   "theme": "ASX Aus Tch",
   "long": "",
-  "short": "",
-  "mcap": 372979678,
-  "exp": 0.0048
+  "short": ""
  },
  {
   "tab": "macro",
@@ -197,9 +177,7 @@
   "yahoo": "MVB.AX",
   "theme": "ASX Banks",
   "long": "",
-  "short": "",
-  "mcap": 259539581.39,
-  "exp": 0.0028
+  "short": ""
  },
  {
   "tab": "macro",
@@ -208,31 +186,34 @@
   "yahoo": "VAS.AX",
   "theme": "ASX 300",
   "long": "",
-  "short": "",
-  "mcap": 20184100000,
-  "exp": 0.0007
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "AUS Category ETFs",
-  "ticker": "SMLL",
-  "yahoo": "SMLL.AX",
-  "theme": "Small Companies",
+  "ticker": "VSO",
+  "yahoo": "VSO.AX",
+  "theme": "Small Companies (Index)",
   "long": "",
-  "short": "",
-  "mcap": 291035363,
-  "exp": 0.0039
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "AUS Category ETFs",
   "ticker": "MVA",
   "yahoo": "MVA.AX",
-  "theme": "Australian Property",
+  "theme": "A-REITs Capped (Diversified)",
   "long": "",
-  "short": "",
-  "mcap": 609837893.95,
-  "exp": 0.0035
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS Category ETFs",
+  "ticker": "VAP",
+  "yahoo": "VAP.AX",
+  "theme": "A-REITs Cap-Wt (Goodman-Led)",
+  "long": "",
+  "short": ""
  },
  {
   "tab": "macro",
@@ -241,20 +222,16 @@
   "yahoo": "FAIR.AX",
   "theme": "Aus Sustainability",
   "long": "",
-  "short": "",
-  "mcap": 1249221763,
-  "exp": 0.0049
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "AUS Category ETFs",
-  "ticker": "SYI",
-  "yahoo": "SYI.AX",
-  "theme": "Aus Se Hi DivYld",
+  "ticker": "VHY",
+  "yahoo": "VHY.AX",
+  "theme": "Aus High Dividend Yield",
   "long": "",
-  "short": "",
-  "mcap": 461554494.17,
-  "exp": 0.002
+  "short": ""
  },
  {
   "tab": "macro",
@@ -263,9 +240,7 @@
   "yahoo": "VLC.AX",
   "theme": "Vanguard MSCI Aus LCos Idx",
   "long": "",
-  "short": "",
-  "mcap": 281200000,
-  "exp": 0.002
+  "short": ""
  },
  {
   "tab": "macro",
@@ -274,9 +249,7 @@
   "yahoo": "IESG.AX",
   "theme": "iShares Core MSCIAusESG",
   "long": "",
-  "short": "",
-  "mcap": 355845264.9,
-  "exp": 0.0009
+  "short": ""
  },
  {
   "tab": "macro",
@@ -285,64 +258,70 @@
   "yahoo": "GRNV.AX",
   "theme": "VanEck MSCI Aus Sustain Eq",
   "long": "",
-  "short": "",
-  "mcap": 198558236.38,
-  "exp": 0.0035
+  "short": ""
  },
  {
   "tab": "macro",
-  "group": "AUS Category ETFs",
-  "ticker": "AGVT",
-  "yahoo": "AGVT.AX",
-  "theme": "AUS Gov 7-12 AUD Bonds",
-  "long": "",
-  "short": "",
-  "mcap": 1072772071,
-  "exp": 0.0022
- },
- {
-  "tab": "macro",
-  "group": "AUS Category ETFs",
-  "ticker": "GOVT",
-  "yahoo": "GOVT.AX",
-  "theme": "Aus Gov Bd",
-  "long": "",
-  "short": "",
-  "mcap": 59498327.47,
-  "exp": 0.001
- },
- {
-  "tab": "macro",
-  "group": "AUS Category ETFs",
-  "ticker": "ILB",
-  "yahoo": "ILB.AX",
-  "theme": "Aus Govt Inflation (5 - 15 Years)",
-  "long": "",
-  "short": "",
-  "mcap": 932852210.7,
-  "exp": 0.0018
- },
- {
-  "tab": "macro",
-  "group": "AUS Category ETFs",
-  "ticker": "IAF",
-  "yahoo": "IAF.AX",
-  "theme": "Aus Core Cps Bd (1 - 10 Years)",
-  "long": "",
-  "short": "",
-  "mcap": 3049860152,
-  "exp": 0.001
- },
- {
-  "tab": "macro",
-  "group": "AUS Category ETFs",
+  "group": "AUS & Global Fixed Income",
   "ticker": "IGB",
   "yahoo": "IGB.AX",
-  "theme": "Aus Treasury (1 - 5 Years)",
+  "theme": "Aus Treasury 1-5y",
   "long": "",
-  "short": "",
-  "mcap": 431828538.1,
-  "exp": 0.0018
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS & Global Fixed Income",
+  "ticker": "VAF",
+  "yahoo": "VAF.AX",
+  "theme": "Aus Composite Bond (Broad IG)",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS & Global Fixed Income",
+  "ticker": "AGVT",
+  "yahoo": "AGVT.AX",
+  "theme": "Aus Government 7-12y",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS & Global Fixed Income",
+  "ticker": "ILB",
+  "yahoo": "ILB.AX",
+  "theme": "Aus Govt Inflation 5-15y",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS & Global Fixed Income",
+  "ticker": "VACF",
+  "yahoo": "VACF.AX",
+  "theme": "Aus Corporate Credit",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS & Global Fixed Income",
+  "ticker": "VIF",
+  "yahoo": "VIF.AX",
+  "theme": "Global Govt Bond (AUD Hedged)",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "AUS & Global Fixed Income",
+  "ticker": "VCF",
+  "yahoo": "VCF.AX",
+  "theme": "Global Credit (AUD Hedged)",
+  "long": "",
+  "short": ""
  },
  {
   "tab": "macro",
@@ -351,9 +330,7 @@
   "yahoo": "IOO.AX",
   "theme": "S&P 100",
   "long": "",
-  "short": "",
-  "mcap": 4404322682,
-  "exp": 0.004
+  "short": ""
  },
  {
   "tab": "macro",
@@ -362,9 +339,16 @@
   "yahoo": "IVV.AX",
   "theme": "S&P 500",
   "long": "",
-  "short": "",
-  "mcap": 10777866730,
-  "exp": 0.0004
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS US Index ETFs",
+  "ticker": "IHVV",
+  "yahoo": "IHVV.AX",
+  "theme": "S&P 500 (AUD Hedged)",
+  "long": "",
+  "short": ""
  },
  {
   "tab": "macro",
@@ -373,9 +357,7 @@
   "yahoo": "IJH.AX",
   "theme": "S&P Mid-Cap",
   "long": "",
-  "short": "",
-  "mcap": 443529939,
-  "exp": 0.0008
+  "short": ""
  },
  {
   "tab": "macro",
@@ -384,9 +366,7 @@
   "yahoo": "IJR.AX",
   "theme": "S&P Small-Cap",
   "long": "",
-  "short": "",
-  "mcap": 703975431,
-  "exp": 0.0008
+  "short": ""
  },
  {
   "tab": "macro",
@@ -395,9 +375,7 @@
   "yahoo": "IXJ.AX",
   "theme": "S&P Hlthcare",
   "long": "",
-  "short": "",
-  "mcap": 1297922879,
-  "exp": 0.0041
+  "short": ""
  },
  {
   "tab": "macro",
@@ -406,9 +384,7 @@
   "yahoo": "IXI.AX",
   "theme": "S&P Cons Stap",
   "long": "",
-  "short": "",
-  "mcap": 146073746.8,
-  "exp": 0.0041
+  "short": ""
  },
  {
   "tab": "macro",
@@ -417,9 +393,16 @@
   "yahoo": "NDQ.AX",
   "theme": "NASDAQ 100",
   "long": "",
-  "short": "",
-  "mcap": 6293985038,
-  "exp": 0.0048
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS US Index ETFs",
+  "ticker": "HNDQ",
+  "yahoo": "HNDQ.AX",
+  "theme": "NASDAQ 100 (AUD Hedged)",
+  "long": "",
+  "short": ""
  },
  {
   "tab": "macro",
@@ -428,9 +411,7 @@
   "yahoo": "RSSL.AX",
   "theme": "Russell 2000",
   "long": "",
-  "short": "",
-  "mcap": 4055457.48,
-  "exp": 0.0018
+  "short": ""
  },
  {
   "tab": "macro",
@@ -484,20 +465,17 @@
   "yahoo": "GDX.AX",
   "theme": "Gold Miners",
   "long": "",
-  "short": "",
-  "mcap": 780755796.46,
-  "exp": 0.0053
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Theme ETFs",
   "ticker": "VAE",
   "yahoo": "VAE.AX",
-  "theme": "FTSE AsiaxJpn Sh Idx",
+  "theme": "Taiwan/Korea AI Hardware, then CN/IN",
   "long": "",
   "short": "",
-  "mcap": 593000000,
-  "exp": 0.004
+  "driver": "AI hardware cycle in Taiwan and Korea first, China and India second"
  },
  {
   "tab": "macro",
@@ -506,20 +484,17 @@
   "yahoo": "ASIA.AX",
   "theme": "Asia Tech Tigers",
   "long": "",
-  "short": "",
-  "mcap": 643605250,
-  "exp": 0.0067
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Theme ETFs",
   "ticker": "CNEW",
   "yahoo": "CNEW.AX",
-  "theme": "China New Economy",
+  "theme": "China Consumer/Health/Tech Selection",
   "long": "",
   "short": "",
-  "mcap": 93649185.68,
-  "exp": 0.0095
+  "driver": "China consumer, health and tech stock selection"
  },
  {
   "tab": "macro",
@@ -528,9 +503,7 @@
   "yahoo": "TECH.AX",
   "theme": "Global Tech",
   "long": "",
-  "short": "",
-  "mcap": 358930345.88,
-  "exp": 0.0045
+  "short": ""
  },
  {
   "tab": "macro",
@@ -539,42 +512,37 @@
   "yahoo": "HACK.AX",
   "theme": "Cybersecurity",
   "long": "",
-  "short": "",
-  "mcap": 1290793498,
-  "exp": 0.0067
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Theme ETFs",
   "ticker": "ROBO",
   "yahoo": "ROBO.AX",
-  "theme": "ROBO Tech",
+  "theme": "Global Factory Automation Capex (JP)",
   "long": "",
   "short": "",
-  "mcap": 217100612.11,
-  "exp": 0.0069
+  "driver": "Global factory automation capex, Japan-led"
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Theme ETFs",
   "ticker": "ACDC",
   "yahoo": "ACDC.AX",
-  "theme": "Battery Tech&Lith",
+  "theme": "Grid Capex & Battery Materials (KR)",
   "long": "",
   "short": "",
-  "mcap": 452828720.55,
-  "exp": 0.0069
+  "driver": "Grid capex and battery materials, Korea-led"
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Theme ETFs",
   "ticker": "CLNE",
   "yahoo": "CLNE.AX",
-  "theme": "Clean Energy",
+  "theme": "Renewable Power Returns & Rates",
   "long": "",
   "short": "",
-  "mcap": 57993717.46,
-  "exp": 0.0065
+  "driver": "Renewable power returns and rates"
  },
  {
   "tab": "macro",
@@ -583,9 +551,7 @@
   "yahoo": "ERTH.AX",
   "theme": "Climate Chg",
   "long": "",
-  "short": "",
-  "mcap": 86581678,
-  "exp": 0.0065
+  "short": ""
  },
  {
   "tab": "macro",
@@ -594,174 +560,171 @@
   "yahoo": "ETHI.AX",
   "theme": "Sustainability",
   "long": "",
-  "short": "",
-  "mcap": 3548347034,
-  "exp": 0.0059
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Theme ETFs",
   "ticker": "GLIN",
   "yahoo": "GLIN.AX",
-  "theme": "Global Infra",
+  "theme": "NA Power, Pipes, Rail, Toll (AUD Hedged)",
   "long": "",
   "short": "",
-  "mcap": 1129220804,
-  "exp": 0.0015
- },
- {
-  "tab": "macro",
-  "group": "HOSTPLUS Theme ETFs",
-  "ticker": "GLPR",
-  "yahoo": "GLPR.AX",
-  "theme": "USA Rental",
-  "long": "",
-  "short": "",
-  "mcap": 417486065.7,
-  "exp": 0.0015
- },
- {
-  "tab": "macro",
-  "group": "HOSTPLUS Theme ETFs",
-  "ticker": "IFRA",
-  "yahoo": "IFRA.AX",
-  "theme": "Utility, Industry & Energy",
-  "long": "",
-  "short": "",
-  "mcap": 1405304145.09,
-  "exp": 0.002
+  "driver": "Regulated North American power demand and grid spending, gas volumes, and toll-like traffic revenue"
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
   "ticker": "IVE",
   "yahoo": "IVE.AX",
-  "theme": "Europe, Australia, Asia, the Far East",
+  "theme": "Developed ex-US (EAFE)",
   "long": "",
-  "short": "",
-  "mcap": 584834846.2,
-  "exp": 0.0032
- },
- {
-  "tab": "macro",
-  "group": "HOSTPLUS Global ETFs",
-  "ticker": "HGBL",
-  "yahoo": "HGBL.AX",
-  "theme": "US Large/Mid Index (AUD Hedged)",
-  "long": "",
-  "short": "",
-  "mcap": 1393778259,
-  "exp": 0.0011
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
   "ticker": "BGBL",
   "yahoo": "BGBL.AX",
-  "theme": "BGBL",
+  "theme": "Developed Mkts ex-Aus",
   "long": "",
-  "short": "",
-  "mcap": 2097228755,
-  "exp": 0.0008
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
-  "ticker": "QHAL",
-  "yahoo": "QHAL.AX",
-  "theme": "QHAL",
+  "ticker": "HGBL",
+  "yahoo": "HGBL.AX",
+  "theme": "Developed Mkts ex-Aus (AUD Hedged)",
   "long": "",
-  "short": "",
-  "mcap": 1927430308.46,
-  "exp": 0.0043
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "VEU",
+  "yahoo": "VEU.AX",
+  "theme": "All-World ex-US",
+  "long": "",
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
   "ticker": "QUAL",
   "yahoo": "QUAL.AX",
-  "theme": "US Quality (Unhedged)",
+  "theme": "Intl Quality",
   "long": "",
-  "short": "",
-  "mcap": 7181922024.54,
-  "exp": 0.004
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
-  "ticker": "ESGI",
-  "yahoo": "ESGI.AX",
-  "theme": "ESGI",
+  "ticker": "QHAL",
+  "yahoo": "QHAL.AX",
+  "theme": "Intl Quality (AUD Hedged)",
   "long": "",
-  "short": "",
-  "mcap": 214919250.27,
-  "exp": 0.0055
- },
- {
-  "tab": "macro",
-  "group": "HOSTPLUS Global ETFs",
-  "ticker": "QMIX",
-  "yahoo": "QMIX.AX",
-  "theme": "MSIC Developed Large & Mid Cap",
-  "long": "",
-  "short": "",
-  "mcap": 349534813.72,
-  "exp": 0.0018
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
   "ticker": "VLUE",
   "yahoo": "VLUE.AX",
-  "theme": "Developed MSCI  Large/Mid (Unhedged)",
+  "theme": "Intl Value",
   "long": "",
-  "short": "",
-  "mcap": 340982216.24,
-  "exp": 0.004
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
-  "ticker": "WXOZ",
-  "yahoo": "WXOZ.AX",
-  "theme": "World equities ex-Aus",
+  "ticker": "ESGI",
+  "yahoo": "ESGI.AX",
+  "theme": "Intl Sustainable (Screened)",
   "long": "",
-  "short": "",
-  "mcap": 465536700.96,
-  "exp": 0.0007
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "QMIX",
+  "yahoo": "QMIX.AX",
+  "theme": "Developed Large/Mid Multifactor",
+  "long": "",
+  "short": ""
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
   "ticker": "WDIV",
   "yahoo": "WDIV.AX",
-  "theme": "Global Div",
+  "theme": "Global High Dividend",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "VEQ",
+  "yahoo": "VEQ.AX",
+  "theme": "Europe",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "VGE",
+  "yahoo": "VGE.AX",
+  "theme": "Emerging Markets",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "IJP",
+  "yahoo": "IJP.AX",
+  "theme": "Japan",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "IZZ",
+  "yahoo": "IZZ.AX",
+  "theme": "China Large-Cap (CDI)",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "NDIA",
+  "yahoo": "NDIA.AX",
+  "theme": "India Nifty 50",
+  "long": "",
+  "short": ""
+ },
+ {
+  "tab": "macro",
+  "group": "HOSTPLUS Global ETFs",
+  "ticker": "GLPR",
+  "yahoo": "GLPR.AX",
+  "theme": "US REIT Rents & Long Rates (AUD Hedged)",
   "long": "",
   "short": "",
-  "mcap": 305804568.81,
-  "exp": 0.0035
+  "driver": "US REIT rents and lower long-term rates, led by seniors housing, data centres and warehouses rather than offices"
  },
  {
   "tab": "macro",
   "group": "HOSTPLUS Global ETFs",
   "ticker": "DJRE",
   "yahoo": "DJRE.AX",
-  "theme": "DJRE",
+  "theme": "Global Real Estate, ESG Tilted (incl Aus)",
   "long": "",
-  "short": "",
-  "mcap": 453859956.4,
-  "exp": 0.002
- },
- {
-  "tab": "macro",
-  "group": "HOSTPLUS Global ETFs",
-  "ticker": "REIT",
-  "yahoo": "REIT.AX",
-  "theme": "World REIT",
-  "long": "",
-  "short": "",
-  "mcap": 533342587.87,
-  "exp": 0.002
+  "short": ""
  },
  {
   "tab": "macro",
@@ -771,7 +734,6 @@
   "theme": "3 - 6 mth Bank Bill",
   "long": "",
   "short": "",
-  "mcap": 817353119.5,
   "yield": 0.0431
  },
  {
@@ -782,7 +744,6 @@
   "theme": "AUS/UK/France Bank Bond",
   "long": "",
   "short": "",
-  "mcap": 2472506815.9,
   "yield": 0.0587
  },
  {
@@ -793,7 +754,6 @@
   "theme": "US Private Credit",
   "long": "",
   "short": "",
-  "mcap": 146707861.25,
   "yield": 0.0998
  },
  {
@@ -804,7 +764,6 @@
   "theme": "AUS bank Senior Floating Rate Bond",
   "long": "",
   "short": "",
-  "mcap": 1711909390,
   "yield": 0.0429
  },
  {
@@ -1012,20 +971,16 @@
   "yahoo": "FANG.AX",
   "theme": "FANG+",
   "long": "",
-  "short": "",
-  "mcap": 1415180540.88,
-  "exp": 0.0035
+  "short": ""
  },
  {
   "tab": "themes",
   "group": "AUS Themes",
   "ticker": "FHNG",
   "yahoo": "FHNG.AX",
-  "theme": "FNAG+ AUD Hedge",
+  "theme": "FANG+ (AUD Hedged)",
   "long": "",
-  "short": "",
-  "mcap": 49708365.56,
-  "exp": 0.0038
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1034,9 +989,7 @@
   "yahoo": "ITEK.AX",
   "theme": "Tech Innovation",
   "long": "",
-  "short": "",
-  "mcap": 7522398.07,
-  "exp": 0.0061
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1045,9 +998,7 @@
   "yahoo": "HHIF.AX",
   "theme": "Hejaz High Inno Active ETF",
   "long": "",
-  "short": "",
-  "mcap": 7325269.01,
-  "exp": 0.0155
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1065,9 +1016,7 @@
   "yahoo": "SEMI.AX",
   "theme": "Semiconductor",
   "long": "",
-  "short": "",
-  "mcap": 366679900.45,
-  "exp": 0.0045
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1085,9 +1034,7 @@
   "yahoo": "GXAI.AX",
   "theme": "AI",
   "long": "",
-  "short": "",
-  "mcap": 129792542.74,
-  "exp": 0.0057
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1096,20 +1043,17 @@
   "yahoo": "AINF.AX",
   "theme": "AI Infra",
   "long": "",
-  "short": "",
-  "mcap": 106990149.34,
-  "exp": 0.0035
+  "short": ""
  },
  {
   "tab": "themes",
   "group": "AUS Themes",
   "ticker": "ROBO",
   "yahoo": "ROBO.AX",
-  "theme": "Robotics Tech",
+  "theme": "Global Factory Automation Capex (JP)",
   "long": "",
   "short": "",
-  "mcap": 244182339.12,
-  "exp": 0.0069
+  "driver": "Global factory automation capex, Japan-led"
  },
  {
   "tab": "themes",
@@ -1118,9 +1062,7 @@
   "yahoo": "RBTZ.AX",
   "theme": "Robotics + AI",
   "long": "",
-  "short": "",
-  "mcap": 305496211,
-  "exp": 0.0057
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1129,9 +1071,7 @@
   "yahoo": "HACK.AX",
   "theme": "CyberSecurity",
   "long": "",
-  "short": "",
-  "mcap": 1338713940,
-  "exp": 0.0067
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1140,9 +1080,7 @@
   "yahoo": "DRIV.AX",
   "theme": "Future Vehicles",
   "long": "",
-  "short": "",
-  "mcap": 11509856,
-  "exp": 0.0067
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1151,9 +1089,7 @@
   "yahoo": "ESPO.AX",
   "theme": "Video Game",
   "long": "",
-  "short": "",
-  "mcap": 105024459.35,
-  "exp": 0.0055
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1162,9 +1098,7 @@
   "yahoo": "DTEC.AX",
   "theme": "Defence Tech",
   "long": "",
-  "short": "",
-  "mcap": 86577908.74,
-  "exp": 0.005
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1173,9 +1107,7 @@
   "yahoo": "DFND.AX",
   "theme": "Global Defence",
   "long": "",
-  "short": "",
-  "mcap": 217673549.04,
-  "exp": 0.0065
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1193,9 +1125,7 @@
   "yahoo": "GMTL.AX",
   "theme": "Green Metals",
   "long": "",
-  "short": "",
-  "mcap": 3990582.42,
-  "exp": 0.0069
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1204,9 +1134,7 @@
   "yahoo": "XMET.AX",
   "theme": "Energy Transition Metals",
   "long": "",
-  "short": "",
-  "mcap": 30483408,
-  "exp": 0.0069
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1215,9 +1143,7 @@
   "yahoo": "WIRE.AX",
   "theme": "Copper Minner",
   "long": "",
-  "short": "",
-  "mcap": 298572642.78,
-  "exp": 0.0065
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1226,9 +1152,7 @@
   "yahoo": "ATOM.AX",
   "theme": "Nuclear",
   "long": "",
-  "short": "",
-  "mcap": 68130781.55,
-  "exp": 0.0069
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1237,9 +1161,7 @@
   "yahoo": "URAN.AX",
   "theme": "Uranium & Energy",
   "long": "",
-  "short": "",
-  "mcap": 9321406.43,
-  "exp": 0.0059
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1248,9 +1170,7 @@
   "yahoo": "URNM.AX",
   "theme": "Uranium Mining",
   "long": "",
-  "short": "",
-  "mcap": 203391549,
-  "exp": 0.0069
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1259,20 +1179,17 @@
   "yahoo": "HGEN.AX",
   "theme": "Hydrogen",
   "long": "",
-  "short": "",
-  "mcap": 30074177.52,
-  "exp": 0.0069
+  "short": ""
  },
  {
   "tab": "themes",
   "group": "AUS Themes",
   "ticker": "CLNE",
   "yahoo": "CLNE.AX",
-  "theme": "Clean Energy",
+  "theme": "Renewable Power Returns & Rates",
   "long": "",
   "short": "",
-  "mcap": 63316679.21,
-  "exp": 0.0065
+  "driver": "Renewable power returns and rates"
  },
  {
   "tab": "themes",
@@ -1281,9 +1198,7 @@
   "yahoo": "MCCL.AX",
   "theme": "Climate Change",
   "long": "",
-  "short": "",
-  "mcap": 127752118.055,
-  "exp": 0.009
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1292,31 +1207,17 @@
   "yahoo": "VBLD.AX",
   "theme": "Global Infra",
   "long": "",
-  "short": "",
-  "mcap": 518000000,
-  "exp": 0.0047
- },
- {
-  "tab": "themes",
-  "group": "AUS Themes",
-  "ticker": "IFRA",
-  "yahoo": "IFRA.AX",
-  "theme": "FTSE Global Infra",
-  "long": "",
-  "short": "",
-  "mcap": 1538669688.22,
-  "exp": 0.002
+  "short": ""
  },
  {
   "tab": "themes",
   "group": "AUS Themes",
   "ticker": "GLIN",
   "yahoo": "GLIN.AX",
-  "theme": "FTSE Global Infra",
+  "theme": "NA Power, Pipes, Rail, Toll (AUD Hedged)",
   "long": "",
   "short": "",
-  "mcap": 1299349766,
-  "exp": 0.0015
+  "driver": "Regulated North American power demand and grid spending, gas volumes, and toll-like traffic revenue"
  },
  {
   "tab": "themes",
@@ -1325,9 +1226,7 @@
   "yahoo": "MICH.AX",
   "theme": "Megallan Infra",
   "long": "",
-  "short": "",
-  "mcap": 521685787,
-  "exp": 0.0116
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1336,9 +1235,7 @@
   "yahoo": "CRYP.AX",
   "theme": "Crypto Innovators",
   "long": "",
-  "short": "",
-  "mcap": 208486530,
-  "exp": 0.0067
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1347,9 +1244,7 @@
   "yahoo": "VBTC.AX",
   "theme": "BTC",
   "long": "",
-  "short": "",
-  "mcap": 344910572.87,
-  "exp": 0.0049
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1358,9 +1253,7 @@
   "yahoo": "QETH.AX",
   "theme": "Etherrum",
   "long": "",
-  "short": "",
-  "mcap": 26347398,
-  "exp": 0.0045
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1369,9 +1262,7 @@
   "yahoo": "FUEL.AX",
   "theme": "Fuel & Gas Co",
   "long": "",
-  "short": "",
-  "mcap": 128245297,
-  "exp": 0.0057
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1380,9 +1271,7 @@
   "yahoo": "MTUM.AX",
   "theme": "AUS Momentum",
   "long": "",
-  "short": "",
-  "mcap": 124350142,
-  "exp": 0.0035
+  "short": ""
  },
  {
   "tab": "themes",
@@ -1391,31 +1280,25 @@
   "yahoo": "FOOD.AX",
   "theme": "Ariculture",
   "long": "",
-  "short": "",
-  "mcap": 61509280,
-  "exp": 0.0057
+  "short": ""
  },
  {
   "tab": "themes",
   "group": "AUS Themes",
   "ticker": "QAU",
   "yahoo": "QAU.AX",
-  "theme": "",
+  "theme": "Gold Bullion (AUD Hedged)",
   "long": "",
-  "short": "",
-  "mcap": 1273409185,
-  "exp": 0.0059
+  "short": ""
  },
  {
   "tab": "themes",
   "group": "AUS Themes",
   "ticker": "OOO",
   "yahoo": "OOO.AX",
-  "theme": "Oil Currency Hedged",
+  "theme": "Crude Oil, Synthetic (AUD Hedged)",
   "long": "",
-  "short": "",
-  "mcap": 91331889,
-  "exp": 0.0129
+  "short": ""
  },
  {
   "tab": "themes",
